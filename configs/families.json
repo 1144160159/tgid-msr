@@ -1,0 +1,287 @@
+{
+  "schema": "dids_mfl_attack_families_v1",
+  "description": "Canonical attack-family label mapping aligned with DIDS-MFL (IEEE TPAMI 2025, Fig. 6).",
+  "reference_doi": "10.1109/TPAMI.2025.3595671",
+  "normal_class_index": 0,
+  "datasets": {
+    "CSE": [
+      {
+        "class_name": "Normal",
+        "original_classes": [
+          0
+        ]
+      },
+      {
+        "class_name": "Bot",
+        "original_classes": [
+          1
+        ]
+      },
+      {
+        "class_name": "BruteForce",
+        "original_classes": [
+          11,
+          14
+        ]
+      },
+      {
+        "class_name": "DoS",
+        "original_classes": [
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "class_name": "DDoS",
+        "original_classes": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "class_name": "Web",
+        "original_classes": [
+          2,
+          3,
+          13
+        ]
+      },
+      {
+        "class_name": "Infiltration",
+        "original_classes": [
+          12
+        ]
+      }
+    ],
+    "Edge": [
+      {
+        "class_name": "Normal",
+        "original_classes": [
+          6
+        ]
+      },
+      {
+        "class_name": "Backdoor",
+        "original_classes": [
+          0
+        ]
+      },
+      {
+        "class_name": "DDoS",
+        "original_classes": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "class_name": "Fingerprint",
+        "original_classes": [
+          5
+        ]
+      },
+      {
+        "class_name": "Password",
+        "original_classes": [
+          7
+        ]
+      },
+      {
+        "class_name": "Scanning",
+        "original_classes": [
+          8
+        ]
+      },
+      {
+        "class_name": "Ransomware",
+        "original_classes": [
+          9
+        ]
+      },
+      {
+        "class_name": "Injection",
+        "original_classes": [
+          10
+        ]
+      },
+      {
+        "class_name": "Uploading",
+        "original_classes": [
+          11
+        ]
+      },
+      {
+        "class_name": "Scanner",
+        "original_classes": [
+          12
+        ]
+      },
+      {
+        "class_name": "XSS",
+        "original_classes": [
+          13
+        ]
+      }
+    ],
+    "BoT": [
+      {
+        "class_name": "Normal",
+        "original_classes": [
+          1
+        ]
+      },
+      {
+        "class_name": "DDoS",
+        "original_classes": [
+          2
+        ]
+      },
+      {
+        "class_name": "DoS",
+        "original_classes": [
+          3
+        ]
+      },
+      {
+        "class_name": "Reconnaissance",
+        "original_classes": [
+          4
+        ]
+      },
+      {
+        "class_name": "Theft",
+        "original_classes": [
+          5
+        ]
+      }
+    ],
+    "ToN": [
+      {
+        "class_name": "Normal",
+        "original_classes": [
+          0
+        ]
+      },
+      {
+        "class_name": "Backdoor",
+        "original_classes": [
+          1
+        ]
+      },
+      {
+        "class_name": "DDoS",
+        "original_classes": [
+          2
+        ]
+      },
+      {
+        "class_name": "DoS",
+        "original_classes": [
+          3
+        ]
+      },
+      {
+        "class_name": "Injection",
+        "original_classes": [
+          4
+        ]
+      },
+      {
+        "class_name": "MITM",
+        "original_classes": [
+          5
+        ]
+      },
+      {
+        "class_name": "Password",
+        "original_classes": [
+          6
+        ]
+      },
+      {
+        "class_name": "Ransomware",
+        "original_classes": [
+          7
+        ]
+      },
+      {
+        "class_name": "Scanning",
+        "original_classes": [
+          8
+        ]
+      },
+      {
+        "class_name": "XSS",
+        "original_classes": [
+          9
+        ]
+      }
+    ],
+    "UNSW": [
+      {
+        "class_name": "Normal",
+        "original_classes": [
+          2
+        ]
+      },
+      {
+        "class_name": "Analysis",
+        "original_classes": [
+          0
+        ]
+      },
+      {
+        "class_name": "Backdoor",
+        "original_classes": [
+          1
+        ]
+      },
+      {
+        "class_name": "DoS",
+        "original_classes": [
+          3
+        ]
+      },
+      {
+        "class_name": "Exploits",
+        "original_classes": [
+          4
+        ]
+      },
+      {
+        "class_name": "Fuzzers",
+        "original_classes": [
+          5
+        ]
+      },
+      {
+        "class_name": "Generic",
+        "original_classes": [
+          6
+        ]
+      },
+      {
+        "class_name": "Reconnaissance",
+        "original_classes": [
+          7
+        ]
+      },
+      {
+        "class_name": "Shellcode",
+        "original_classes": [
+          8
+        ]
+      },
+      {
+        "class_name": "Worms",
+        "original_classes": [
+          9
+        ]
+      }
+    ]
+  }
+}
